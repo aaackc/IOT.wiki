@@ -19,7 +19,7 @@ Workflow:
 We got the cables connection wrong. After we checked with code to troubleshoot the connection, we found out that the connection wasn’t connected in the correct way. Next, we changed the connection and adjusted the code to work as traffic light.
 Circuit Diagram:
 
-
+![](https://github.com/aaackc/IOT/blob/master/IMG_7123.jpg)
 
 
 
