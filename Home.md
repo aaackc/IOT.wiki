@@ -35,3 +35,7 @@ First, we faced electrical connection issue and after help from the instructor t
 
 Conclusion:
 In conclusion, we struggled with some electrical connection experience and code adjustment; However, we learned how the power was distributed through the Arduino board and how the pin nodes’ codes could give the orders to the LED lights to be working as a traffic light.  
+
+Video link:
+
+https://www.youtube.com/watch?v=qNkPW0omIu4
