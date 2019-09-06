@@ -43,7 +43,7 @@ First we connected both the LCD monitor and Wi-Fi to the circuit. Also, started 
 ## **Circuit Diagram:**
 
 ![](https://github.com/aaackc/IOT/blob/master/ICP3/Documentation/20190906_111512.jpg)
-https://github.com/aaackc/IOT/blob/master/ICP3/Documentation/20190906_111520.jpg
+![](https://github.com/aaackc/IOT/blob/master/ICP3/Documentation/20190906_111520.jpg)
 
 ## **Parameters:**
 
