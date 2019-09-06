@@ -1,4 +1,4 @@
-**Github:**
+## ### **Github:**
 
 •	Github.com/AnthonyYos/IoT
 •	github.com/aaackc
@@ -45,7 +45,7 @@ First we connected both the LCD monitor and Wi-Fi to the circuit. Also, started 
 ![](https://github.com/aaackc/IOT/blob/master/ICP3/Documentation/20190906_111512.jpg)
 https://github.com/aaackc/IOT/blob/master/ICP3/Documentation/20190906_111520.jpg
 
-**Parameters: **
+**Parameters:**
 
 •	LCD prints sensor results 
 •	Wi-fi was changed to connect to a specific hotspot, and use a thingspeak write API key
