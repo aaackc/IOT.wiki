@@ -23,7 +23,11 @@ In Module1 _ICP4 we started to connect the circuit as it’s asked int the lesso
 ## Workflow:
 
 First, we connected both the LED LIGHT and Bluetooth device to the circuit. Also, started to build our app using MIT website then we download it to one of our smartphones. We had some difficulty identify our Bluetooth to work and controlling led light, we had to disconnect the pin 0 and reconnected again to make it work, but we were missing library code also to make sure that we can run the app. Eventually, we were able to complete the task.
-Circuit Diagram:
+
+## Circuit Diagram:
+
+https://github.com/aaackc/IOT/blob/master/ICP4/Documentation/DIGRAM.jpg
+
   
 ## Parameters: 
 
