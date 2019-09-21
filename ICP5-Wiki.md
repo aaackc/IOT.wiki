@@ -29,7 +29,7 @@ o	timestamp -> openweather -> extractMessage ->
 
 # Flow Diagram:
 
-https://github.com/AnthonyYos/IoT/blob/master/ICP5/Flow%20Diagram.png
+https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Flow%20Diagram.png
 
 # Parameters:
 
