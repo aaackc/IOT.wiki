@@ -36,19 +36,19 @@ o	timestamp -> openweather -> extractMessage ->
 
 ## Flow Diagram:
 
-https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Flow%20Diagram.png
+![](https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Flow%20Diagram.png)
 
 ## Parameters:
 
 •	Wrote function that would extract our weather data.
 
-https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Message%20Function.png  
+![](https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Message%20Function.png) 
 
 •	Added api key from openweathermap and twitter.
 
-https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Email.png
+![](https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Email.png)
 
-https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Twitter.png
+![](https://github.com/aaackc/IOT/blob/master/ICP5/Documentation/Twitter.png)
     
 ## Evaluation & Discussion:
 
