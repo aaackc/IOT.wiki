@@ -30,8 +30,7 @@ First, we connected both the LED LIGHT and Bluetooth device to the circuit. Also
 
 ## Circuit Diagram:
 
-https://github.com/aaackc/IOT/blob/master/ICP4/Documentation/DIGRAM.jpg
-
+![](https://github.com/aaackc/IOT/blob/master/ICP4/Documentation/DIGRAM.jpg)
   
 ## Parameters: 
 
