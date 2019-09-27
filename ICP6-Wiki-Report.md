@@ -25,13 +25,13 @@ We created one flow at a time, fully understanding what's going on before moving
 
 ## Flow Diagrams:
 
-https://github.com/aaackc/IOT/blob/master/ICP6/Documentation/Change%20Mode.png
+![](https://github.com/aaackc/IOT/blob/master/ICP6/Documentation/Change%20Mode.png)
 
-https://github.com/aaackc/IOT/blob/master/ICP6/Documentation/RBE%20Node.png
+![](https://github.com/aaackc/IOT/blob/master/ICP6/Documentation/RBE%20Node.png)
 
-https://github.com/aaackc/IOT/blob/master/ICP6/Documentation/Range%20Node.png
+![](https://github.com/aaackc/IOT/blob/master/ICP6/Documentation/Range%20Node.png)
 
-https://github.com/aaackc/IOT/blob/master/ICP6/Documentation/Switch%20Node.png
+![](https://github.com/aaackc/IOT/blob/master/ICP6/Documentation/Switch%20Node.png)
        
 ## Parameters:
 
