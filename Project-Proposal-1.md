@@ -51,3 +51,7 @@ We will be adding our conclusion once we actually finish the project.
 We used this to get our motivation and to use as a reference for our project. https://circuitdigest.com/microcontroller-projects/arduino-smart-blind-stick
 
 We also used our previous in class programming assignments.
+
+Video of presentation:
+
+https://www.youtube.com/watch?v=c5M4sw7j6iQ&feature=youtu.be
