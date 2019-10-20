@@ -37,7 +37,9 @@ We started going through all sensors’ ICPs in module1 and used circuit diagram
 ## Parameters:
 
 •	Copied function from ICPs to take the temp, dust, humidity, UV, light, heartbeat, and barometer in their measurements and output them into LCD and dashboard.
+
 •	Created buttons on MIT for Bluetooth connection.
+
 •	Created a flow that would interact with the arduino and show the dashboard for output data.
 
 ## Evaluation & Discussion:
