@@ -31,14 +31,18 @@ We started going through all sensors’ ICPs in module1 and used circuit diagram
 
 ![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/lab1_%20circuit.jpg)
 
-![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/MIT%20App.png)
-
    
 ## Parameters:
 
 •	Copied function from ICPs to take the temp, dust, humidity, UV, light, heartbeat, and barometer in their measurements and output them into LCD and dashboard.
 
+![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/Bluetooth%20actions.png)
+
+![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/Function%20refactor.png)
+
 •	Created buttons on MIT for Bluetooth connection.
+
+![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/MIT%20App.png)
 
 •	Created a flow that would interact with the arduino and show the dashboard for output data.
 
