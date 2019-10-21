@@ -44,6 +44,12 @@ We started going through all sensors’ ICPs in module1 and used circuit diagram
 
 ![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/MIT%20App.png)
 
+![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/MIT%20block-1.png)
+
+![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/MIT%20block-2.png)
+
+![](https://github.com/aaackc/IOT/blob/master/Module1(ICPs)/Lab1/Documentation/MIT%20block-3.png)
+
 •	Created a flow that would interact with the arduino and show the dashboard for output data.
 
 ## Evaluation & Discussion:
