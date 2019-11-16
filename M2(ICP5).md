@@ -32,7 +32,6 @@ o	Create functions for car movement and sonar distance.
 •	Tested for automatic car movement if obstacle in front is close by.
 
 ## Circuit Diagram:
-
 ![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs/ICP12/Documentation/Car%20circuit.jpg)
  
 ## Parameters:
