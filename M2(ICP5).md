@@ -32,6 +32,7 @@ The purpose of ICP 12 was to create a robot car that would be able move using us
 •	Tested for automatic car movement if obstacle in front is close by.
 
 ## Circuit Diagram:
+
 ![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs/ICP12/Documentation/Car%20circuit.jpg)
  
 ## Parameters:
