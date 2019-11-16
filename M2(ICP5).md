@@ -21,11 +21,11 @@ The purpose of ICP 12 was to create a robot car that would be able move using us
 
 •	Divided tasks between members
 
-o	Build chassis for car and test wheels if they works properly.
+•	Build chassis for car and test wheels if they works properly.
 
-o	Build the app using app inventor.
+•	Build the app using app inventor.
 
-o	Create functions for car movement and sonar distance.
+•	Create functions for car movement and sonar distance.
 
 •	Implemented bluetooth functionality and tested user input for each direction.
 
