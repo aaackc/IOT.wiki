@@ -33,25 +33,25 @@ The purpose of ICP 12 was to create a robot car that would be able move using us
 
 ## Circuit Diagram:
 
-![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs/ICP12/Documentation/Car%20circuit.jpg)
+![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs)/ICP12/Documentation/Carcircuit.jpg)
  
 ## Parameters:
 
 •	Function that changes wheel speed based on user input. 
  
-![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs/ICP12/Documentation/forward%20and%20stop%20functions.png)
+![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs)/ICP12/Documentation/forward%26stopfunctions.png)
 
 •	Function that finds the distance of objects in front of sonar.
 
-![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs/ICP12/Documentation/backward%20and%20turn%20functions.png)  
+![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs)/ICP12/Documentation/backward%26turnfunctions.png)
 
 •	User input for movement
 
-![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs/ICP12/Documentation/Bluetooth%20actions.png)
+![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs)/ICP12/Documentation/Bluetoothactions.png)
 
-![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs/ICP12/Documentation/App.jpg)
+![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs)/ICP12/Documentation/App.jpg)
 
-![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs/ICP12/Documentation/App%20inventor%20blocks.png)
+![](https://github.com/aaackc/IOT/blob/master/Module2(ICPs)/ICP12/Documentation/Appinventorblocks.png)
       
 ## Evaluation & Discussion:
 
