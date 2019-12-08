@@ -4,7 +4,7 @@
 
 Github.com/AnthonyYos/IoT
 
-github.com/aaackc
+github.com/aaackc/IOT
 
 github.com/s0720bae
 
@@ -48,12 +48,18 @@ first we had to assemble the robot arm based on this page guide https://www.hack
 
 ## App Diagram:
  
+![](https://github.com/aaackc/IOT/blob/master/IOT/ICP13%2614/Documentation/Annotation.png)
+
+![](https://github.com/aaackc/IOT/blob/master/IOT/ICP13%2614/Documentation/Annotation1.png)
+
+![](https://github.com/aaackc/IOT/blob/master/IOT/ICP13%2614/Documentation/Annotation2.png)
 
 ## Circuit Diagram:
 
+![](https://github.com/aaackc/IOT/blob/master/IOT/ICP13%2614/Documentation/arm.png)
 
+![](https://github.com/aaackc/IOT/blob/master/IOT/ICP13%2614/Documentation/digram.png)
  
-
 ## Parameters:
 
 Here is list of Hardware & Software we used:
